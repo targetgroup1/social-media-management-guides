@@ -1,0 +1,16 @@
+title: Social Media Management Guides
+description: Practical guides to social media management, scheduling and content calendars for small businesses, creators and agencies.
+url: https://targetgroup1.github.io
+baseurl: /social-media-management-guides
+lang: en-GB
+author: Dani Diemzy
+theme: minima
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+minima:
+  date_format: "%-d %b %Y"
+header_pages:
+  - about.md
